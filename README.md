@@ -1,3 +1,4 @@
+<img width="1344" height="756" alt="haqqi" src="https://github.com/user-attachments/assets/6a3f6d27-8029-434b-b287-a798bbaca3e3" />
 ================================================================================
   HAQQI - Multilingual Grievance Redressal System for Migrant Workers
 ================================================================================
